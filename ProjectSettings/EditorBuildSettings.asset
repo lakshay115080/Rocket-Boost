@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Basic.unity
+    guid: f51d7c22eb09df44a95e51a88f67d188
+  - enabled: 1
+    path: Assets/Scenes/Fuel.unity
+    guid: 7a5debec12bb46243902ce737e979f01
+  - enabled: 1
+    path: Assets/Scenes/over.unity
+    guid: 4dec79976e242504cafab535b985fde8
+  - enabled: 1
+    path: Assets/Scenes/difficulty 1.unity
+    guid: 91e21349ce69f7f4e9b42d4a456d4dcb
+  - enabled: 1
+    path: Assets/Scenes/difficulty 2.unity
+    guid: c091ca0a79199d8458b06cfc3d9dec61
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_UseUCBPForAssetBundles: 0
